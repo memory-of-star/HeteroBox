@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2024.03.27.22:43:21"
+ outputDirectory="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="AGIB027R29A1E2VR3"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="2"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_INCLK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_INCLK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_INCLK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="inclk" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="inclk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="clock_div1x" kind="clock" start="1">
+   <property name="associatedDirectClock" value="" />
+   <property name="clockRate" value="0" />
+   <property name="clockRateKnown" value="false" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="clock_div1x" direction="output" role="clk" width="1" />
+  </interface>
+  <interface name="clock_div2x" kind="clock" start="1">
+   <property name="associatedDirectClock" value="" />
+   <property name="clockRate" value="0" />
+   <property name="clockRateKnown" value="false" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="clock_div2x" direction="output" role="clk" width="1" />
+  </interface>
+ </perimeter>
+ <entity kind="clock_control" version="1.0" name="clock_control">
+  <parameter name="AUTO_INCLK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_INCLK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="AGIB027R29A1E2VR3" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex" />
+  <parameter name="AUTO_INCLK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="2" />
+  <generatedFiles>
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/synth/clock_control.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/synth/clock_control.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="/data/intelFPGA_pro/22.3/ip/altera/megafunctions/intelclkctrl/intelclkctrl_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="clock_control">"Generating: clock_control"</message>
+   <message level="Info" culprit="clock_control">"Generating: clock_control_intelclkctrl_200_lgtm33a"</message>
+   <message level="Info" culprit="intelclkctrl_0">Generating top-level entity clock_control_intelclkctrl_200_lgtm33a.</message>
+   <message level="Info" culprit="intelclkctrl_0">Verilog entity generation was successful</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intelclkctrl"
+   version="2.0.0"
+   name="clock_control_intelclkctrl_200_lgtm33a">
+  <parameter name="GLITCH_FREE_SWITCHOVER" value="false" />
+  <parameter name="NUM_CLOCKS" value="1" />
+  <parameter name="CLOCK_DIVIDER_OUTPUTS" value="2" />
+  <parameter name="device_family" value="Agilex" />
+  <parameter name="ENABLE_TYPE" value="2" />
+  <parameter name="ENABLE" value="false" />
+  <parameter name="ENABLE_REGISTER_TYPE" value="1" />
+  <parameter name="CLOCK_DIVIDER" value="true" />
+  <generatedFiles>
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a.v"
+       attributes="" />
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a_parameters.tcl"
+       attributes="" />
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a.sdc"
+       attributes="NO_AUTO_INSTANCE_DISCOVERY NO_SDC_PROMOTION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a.v"
+       attributes="" />
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a_parameters.tcl"
+       attributes="" />
+   <file
+       path="/home/yiqi/cxl_ip/neomem_fpga/hardware_test_design/clock_control/intelclkctrl_200/synth/clock_control_intelclkctrl_200_lgtm33a.sdc"
+       attributes="NO_AUTO_INSTANCE_DISCOVERY NO_SDC_PROMOTION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="/data/intelFPGA_pro/22.3/ip/altera/megafunctions/intelclkctrl/intelclkctrl_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="clock_control" as="intelclkctrl_0" />
+  <messages>
+   <message level="Info" culprit="clock_control">"Generating: clock_control_intelclkctrl_200_lgtm33a"</message>
+   <message level="Info" culprit="intelclkctrl_0">Generating top-level entity clock_control_intelclkctrl_200_lgtm33a.</message>
+   <message level="Info" culprit="intelclkctrl_0">Verilog entity generation was successful</message>
+  </messages>
+ </entity>
+</deploy>

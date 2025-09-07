@@ -1,0 +1,8 @@
+	component clock_control is
+		port (
+			inclk       : in  std_logic := 'X'; -- clk
+			clock_div1x : out std_logic;        -- clk
+			clock_div2x : out std_logic         -- clk
+		);
+	end component clock_control;
+

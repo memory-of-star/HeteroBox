@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_error>
+	<sub_system>ERR</sub_system>
+	<callstack>	0x713e599336a4: ccl_err + 0x136a4 (_ZN22ERR_UNWINDER_BACKTRACE15get_stack_traceEPPKviiPv + 0xe0)
+	0x713e5b345d6c: ccl_msg + 0x91d6c (_Z21msg_ie_get_call_stackPv + 0xc4)
+	0x713e5b347cd2: ccl_msg + 0x93cd2 (_ZN18MSG_INTERNAL_ERROR12report_fatalEPKcPvb + 0x40)
+	0x713e599370b1: ccl_err + 0x170b1 (_Z26err_report_fatal_exceptionPKcPvb + 0x60)
+	0x713e59937351: ccl_err + 0x17351 (err_sigaction_handler + 0x191)
+	0x713e51842520: c + 0x42520
+	0x713e47666bb4: fitter_fitcc + 0x66bb4 (_ZN16FITCC_TEMP_MODEL24read_from_temp_qdb_modelEv.cold + 0)
+	0x713e4772e7ee: fitter_fitcc + 0x12e7ee (_ZN12FITCC_UNLOAD18reload_device_dataE18FITCC_UNLOAD_STAGE + 0xbe)
+	0x713dbe00d58f: fitter_vpr20kmain + 0x80d58f (_ZN14AA_DAP_MANAGERD1Ev + 0x2f)
+	0x713dbe005127: fitter_vpr20kmain + 0x805127 (_Z28aa_flow_do_placement_attemptv + 0x87)
+	0x713dbdfa79b4: fitter_vpr20kmain + 0x7a79b4 (_Z13aa_flow_placev + 0x134)
+	0x713dbdeb14ee: fitter_vpr20kmain + 0x6b14ee (_ZN12_GLOBAL__N_114place_internalE19e_fitter_flow_stagePy + 0xe)
+	0x713dbdeb1457: fitter_vpr20kmain + 0x6b1457 (_ZN13VPR_QI_FACADE13vpr_bsyn_flowEv + 0x1e7)
+	0x713e42d0ba13: fitter_fdrgn + 0x10ba13 (_ZN12FDRGN_EXPERT9run_placeEv + 0x2e3)
+	0x713e42d0bf78: fitter_fdrgn + 0x10bf78 (_ZN12FDRGN_EXPERT5placeEv + 0x4c8)
+	0x713e42bbc51b: comp_fit2 + 0x3c51b (fit2_fit_place_auto + 0x163)
+	0x713e5544c942: tcl8.6 + 0x4c942 (TclNRRunCallbacks + 0x42)
+	0x713e42ba89c7: comp_fit2 + 0x289c7 (fit2_fit_place + 0x2fb)
+	0x713e5544c942: tcl8.6 + 0x4c942 (TclNRRunCallbacks + 0x42)
+	0x713e5544de7b: tcl8.6 + 0x4de7b (TclEvalEx + 0x68b)
+	0x713e554f3f0e: tcl8.6 + 0xf3f0e (Tcl_FSEvalFileEx + 0x25e)
+	0x713e554f3ffe: tcl8.6 + 0xf3ffe (Tcl_EvalFile + 0x2e)
+	0x713e7454c8fb: comp_qexe + 0x2a8fb (_Z24qexe_evaluate_tcl_scriptRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE + 0x3de)
+	0x713e7454fd72: comp_qexe + 0x2dd72 (_ZL11qexe_do_tclP14QEXE_FRAMEWORKRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_RKNS1_4listIS6_SaIS6_EEEbb + 0x4c2)
+	0x713e74550e7a: comp_qexe + 0x2ee7a (_Z19qexe_run_tcl_optionP14QEXE_FRAMEWORKPKcPNSt7__cxx114listINS3_12basic_stringIcSt11char_traitsIcESaIcEEESaIS9_EEEb + 0x66e)
+	0x713e74cca294: comp_qcu + 0x5e294 (_ZN3QCU6DETAIL26intialise_qhd_and_run_qexeER13QCU_FRAMEWORKRK8FIO_PATHRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESD_PKcPNS6_4listISB_SaISB_EEEb + 0x99)
+	0x713e74cca66e: comp_qcu + 0x5e66e (_Z18qcu_run_tcl_optionP13QCU_FRAMEWORKPKcPNSt7__cxx114listINS3_12basic_stringIcSt11char_traitsIcESaIcEEESaIS9_EEEb + 0x343)
+	0x713e7455621c: comp_qexe + 0x3421c (_Z18qexe_standard_mainP14QEXE_FRAMEWORKPPK22QEXE_OPTION_DEFINITIONiPPKc + 0xba2)
+	   0x40ad4c: quartus_fit + 0x40ad4c (_Z10qfit2_mainiPPKc + 0x8c)
+	0x713e5b302886: ccl_msg + 0x4e886 (_Z15msg_main_threadPv + 0x10)
+	0x713e5b303aa4: ccl_msg + 0x4faa4 (_Z18msg_thread_wrapperPFPvS_ES_ + 0x8c)
+	0x713e5998c468: ccl_mem + 0x1f468 (_Z18mem_thread_wrapperPFPvS_ES_ + 0x98)
+	0x713e59930f3a: ccl_err + 0x10f3a (_Z18err_thread_wrapperPFPvS_ES_ + 0x1e)
+	0x713e598d67f5: ccl_thr + 0xb7f5 (thr_thread_wrapper + 0x15)
+	0x713e5b3039c4: ccl_msg + 0x4f9c4 (_Z12msg_exe_mainiPPKcPFiiS1_E + 0xd8)
+	0x713e51829d90: c + 0x29d90
+	0x713e51829e40: c + 0x29e40 (__libc_start_main + 0x80)
+	   0x406289: quartus_fit + 0x406289 (_start + 0x29)
+</callstack>
+	<error>*** Fatal Error: Segment Violation: faulting address=0x90, PC=0x713e47666bb4 : 0x713e47666bb4: fitter_fitcc!FITCC_TEMP_MODEL::read_from_temp_qdb_model() [clone .cold]</error>
+	<date>Fri Sep  5 17:14:32 2025
+</date>
+	<version>Version 22.3.0 Build 104 09/14/2022 SC Pro Edition</version>
+</internal_error>
